@@ -1,0 +1,8 @@
+RewriteEngine On
+RewriteRule ^v1/admin/?$ admin.php [QSA,L]
+RewriteRule ^admin/?$ admin.php [QSA,L]
+RewriteRule ^v1/?$ api.php [QSA,L]
+
+
+
+
