@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: apix
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /v1?action=health
